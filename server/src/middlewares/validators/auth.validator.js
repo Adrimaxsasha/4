@@ -18,7 +18,8 @@ const coderRegistrationSchema = Joi.object({
   last_name: Joi.string().trim().min(2).max(50).required(),
   email: Joi.string().email().required(),
   password: Joi.string().min(8).required(),
-  about: Joi.string().max(500).optional(),
+  description: Joi.string().max(500).optional(),  // cambiado de 'about'
+  avatar: Joi.string().uri().optional(),         // opcional, para avatar
 });
 
 const managerRegistrationSchema = Joi.object({
@@ -26,7 +27,7 @@ const managerRegistrationSchema = Joi.object({
   last_name: Joi.string().trim().min(2).max(50).required(),
   email: Joi.string().email().required(),
   password: Joi.string().min(8).required(),
-  about: Joi.string().max(500).optional(),
+  avatar: Joi.string().uri().optional(),         // opcional, para avatar
 });
 
 const loginSchema = Joi.object({

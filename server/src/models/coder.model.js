@@ -36,6 +36,10 @@ const coderSchema = new mongoose.Schema(
       default: 0,
       min: 0,
     },
+    is_verified: {
+      type: Boolean,
+      default: false,
+    },
   },
   { timestamps: true }
 );

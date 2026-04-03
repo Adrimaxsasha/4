@@ -6,6 +6,7 @@ const {
   registerManager,
   loginCoder,
   loginManager,
+  verifyAccount,
 } = require("../controllers/auth.controller");
 
 const {
@@ -19,5 +20,7 @@ router.post("/coder/login", validateLogin, loginCoder);
 
 router.post("/manager/register", validateManagerRegistration, registerManager);
 router.post("/manager/login", validateLogin, loginManager);
+
+router.get("/verify", verifyAccount);
 
 module.exports = router;
